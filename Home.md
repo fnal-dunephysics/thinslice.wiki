@@ -55,6 +55,13 @@ make install -j4
   * ThinSlice::BookHistograms: book histograms
   * ThinSlice::ProcessEvent: 
     * Call HadAna::ProcessEvent
+    * Calculate true slice ID
+    * Calculate reco slice ID
+    * Fill pion energy in each slice
+    * Fill unfolding matrix
+  * ThinSlice::FillHistograms: fill histograms
+  * ThinSlice::SaveHistograms: save histograms
+  * ThinSlice::CalcXS: calculate cross sections
 * RunCrossSection.cxx: main function to run program and save histograms
 
 # How to run
