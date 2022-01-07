@@ -37,15 +37,24 @@ make install -j4
 
 # Input files
 
-* Data: /dune/data/users/calcuttj/pduneana_Prod4_1GeV_5387_5_12_21.root
+* Data: root://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/dune/archive/sam_managed_users/tjyang/data/9/f/5/1/102e32ac-8d8d-44c6-8df0-6a0eb76ba1b4-whole_data.root
 
-* MC: /dune/data/users/calcuttj/pduneana_Prod4a_1GeV_5_14_21.root
+* MC: root://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/dune/archive/sam_managed_users/tjyang/data/e/1/4/6/f52abbdc-f3f1-4b1e-9b05-0e25fd4bd232-whole_mc.root
 
 # Code
 
 * anavar: interface to input ntuple variables
 * HadAna: select desired particles, apply selection
 * ThinSlice: define reco and true slice ID, book and fill histograms
+  * ThinSlice::Run
+    * Book histograms (BookHistograms)
+    * Loop over all events
+    * Select beam or cosmic event
+    * Process each event (ProcessEvent)
+    * Save histograms after each cut
+  * ThinSlice::BookHistograms: book histograms
+  * ThinSlice::ProcessEvent: 
+    * Call HadAna::ProcessEvent
 * RunCrossSection.cxx: main function to run program and save histograms
 
 # How to run
